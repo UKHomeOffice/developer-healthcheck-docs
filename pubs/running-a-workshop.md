@@ -6,6 +6,15 @@ order: 50
 
 [[toc]]
 
+## Reaching out to the product team
+The first step in running a workshop is to reach out to the product team to propose a healthcheck session with their developer squad.
+Be sure to include the following:
+- What is the purpose of the workshop?
+- What are the indicators that will be scored?
+- Who will be running the workshop?
+- How will the workshop be run?
+- The aim of this workshop is to discuss the true feelings of the engineering squad, meaning that the metrics returned to the product team will be accurate information.
+
 ## Before the session
 Before running a squad healthcheck session you need the entire engineering team to block out at least 2 hours in the calendar. If you run out of time, just follow up with another session - don’t rush the session!
 

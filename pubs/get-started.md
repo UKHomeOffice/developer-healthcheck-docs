@@ -6,6 +6,9 @@ order: 10
 
 [[toc]]
 
+## Quick start
+[Running a workshop](/running-a-workshop/) covers the basics of how to run a developer healthcheck workshop.
+
 ## Who is this documentation for?
 This documentation is for software developers.
 
